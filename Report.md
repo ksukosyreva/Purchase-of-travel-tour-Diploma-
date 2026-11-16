@@ -21,19 +21,20 @@
 - *Окружение*: Docker (MySQL, PostgreSQL, gate-simulator), GitHub Actions (CI).
 
 ## Статистика тестирования
-- Всего тест-кейсов: 52
+- Всего тест-кейсов: 51
 
-- Успешных тест-кейсов: 43 (82.69%)
+- Успешных тест-кейсов: 41 (80.39%)
 
-- Неуспешных тест-кейсов: 9 (17.31%)
+- Неуспешных тест-кейсов: 10 (19.6%)
 
 С подробной статистикой, графиками и списком упавших тестов можно ознакомиться в сгенерированном Allure-отчете (папка build/reports/allure-report).
-![allure report](https://private-user-images.githubusercontent.com/273953380/694901414-ef62ec3c-2db0-494e-8e24-42190900cc75.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTQ0MDcxNTcsIm5iZiI6MTc5NDQwNjg1NywicGF0aCI6Ii8yNzM5NTMzODAvNjk0OTAxNDE0LWVmNjJlYzNjLTJkYjAtNDk0ZS04ZTI0LTQyMTkwOTAwY2M3NS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTExMVQxNDIwNTdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03YjgwNWIwZGY4MzIxOTBkOWRjMWJjMWI5YmJmMWNkNmIyYTY3YjU0ZGQ1YmEwMjgyYjU0OTQyYWEzOTM4YTljJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.ChvejoCuswmImkQVgCSVMUWz8LKmPCPRafj_wr4BgzA)
+Или по ссылке ниже:
+![allure report](./screenshots/allureReport.png)
 
 
 ## Найденные дефекты
 
-Все 9 упавших тестов связаны с реальными дефектами тестируемого приложения (SUT). Подробное описание, шаги воспроизведения и скриншоты задокументированы в разделе Issues данного репозитория. Всего в ходе тестирования было выявлено и задокументировано 10 дефектов:
+Все 10 упавших тестов связаны с реальными дефектами тестируемого приложения (SUT). Подробное описание, шаги воспроизведения и скриншоты задокументированы в разделе Issues данного репозитория. Всего в ходе тестирования было выявлено и задокументировано 10 дефектов:
 
 **Ошибки валидации поля «Владелец»**:
 
