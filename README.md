@@ -63,7 +63,8 @@
 `./gradlew allureServe`
 
 ## Скриншот отчета Allure
-<img width="1920" height="894" alt="image" src="https://github.com/user-attachments/assets/ef62ec3c-2db0-494e-8e24-42190900cc75" />
+
+<img width="1920" height="919" alt="2026-11-16_09-36-50" src="https://github.com/user-attachments/assets/b238fd9a-3198-45e2-b78b-1fc173db01d8" />
 
 
 ## Особенности реализации и тестирования
